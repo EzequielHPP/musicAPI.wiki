@@ -1,5 +1,10 @@
 ## Music api Endpoints
 
+Also for every request made to the API you need to have the token that was give to you when you registered on the request header like:
+```
+Authorization: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+```
+
 | Methood | Endpoint                        | Description                        | Returns                                   |
 |---------|---------------------------------|------------------------------------|-------------------------------------------|
 | GET     | /api/v1/albums                  | Get all albums                     | Array of Albums objects                   |
